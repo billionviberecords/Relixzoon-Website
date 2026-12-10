@@ -13,13 +13,16 @@ window.RZ_CONFIG = {
 
   /* ---------- Links (use full https:// addresses) ---------- */
   links: {
-    waitlist:      "https://waitlist.relixzoon.com",   // Launch waitlist (live)
-    app:           "",   // Main RelixZoon web app, e.g. "https://app.relixzoon.com"
-    discover:      "",   // Public Discover feed in the app, if it can be opened without logging in
-    artistSignup:  "",   // Artist registration page — leave empty until registration is public
-    fanSignup:     "",   // Fan registration page — leave empty until registration is public
-    privacy:       "",   // Privacy Policy page
-    terms:         "",   // Terms and Conditions page
+    // Launch (owner decision 10 Dec 2026): no more waitlist. Every "Sign up" button opens the app's
+    // sign-up page, where people choose Fan, Artist or Label.
+    waitlist:      "",
+    signup:        "https://app.relixzoon.com/auth?mode=signup",
+    app:           "https://app.relixzoon.com",   // Main RelixZoon web app
+    discover:      "https://app.relixzoon.com",   // Discover opens without logging in
+    artistSignup:  "https://app.relixzoon.com/auth?mode=signup",
+    fanSignup:     "https://app.relixzoon.com/auth?mode=signup",
+    privacy:       "https://app.relixzoon.com/legal#privacy",
+    terms:         "https://app.relixzoon.com/legal#terms",
     contactEmail:  ""    // e.g. "hello@relixzoon.com" — real, monitored address only
   },
 

@@ -37,7 +37,7 @@
 
   /* ---------- Links: verified destination or "coming soon" ---------- */
   function resolve(key) {
-    if (key === "getStarted") return links.waitlist || links.app || links.artistSignup || "";
+    if (key === "getStarted") return links.signup || links.waitlist || links.app || links.artistSignup || "";
     if (key === "contact") return links.contactEmail ? "mailto:" + links.contactEmail.trim() : "";
     return links[key] || "";
   }
